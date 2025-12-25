@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.ipynb
+logs/
+data/
+final_state.png
+login_result.png
